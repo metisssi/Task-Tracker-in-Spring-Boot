@@ -37,10 +37,11 @@ public class TaskList {
     public TaskList() {
     }
 
-    public TaskList(UUID id, String description, String title, List<Task> tasks, LocalDateTime created, LocalDateTime updated) {
+    public TaskList(UUID id, String title, String description, List<Task> tasks,
+                    LocalDateTime created, LocalDateTime updated) {
         this.id = id;
-        this.description = description;
         this.title = title;
+        this.description = description;
         this.tasks = tasks;
         this.created = created;
         this.updated = updated;
